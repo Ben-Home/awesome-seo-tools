@@ -1,0 +1,11 @@
+name = "Little Warden"
+url = "https://littlewarden.com/"
+category = "technical-audit"
+blurb = "Watches sites for changes to domains, certificates, redirects, titles and robots.txt."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = "https://littlewarden.com/features/api"
+mcp_server = "https://littlewarden.com/features/mcp-server"
+maintainer = false

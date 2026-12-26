@@ -1,0 +1,11 @@
+name = "LinkResearchTools"
+url = "https://www.linkresearchtools.com/"
+category = "backlinks"
+blurb = "Backlink audits, link risk checks and disavow files, with data from many link sources."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = ""
+mcp_server = ""
+maintainer = false
