@@ -1,0 +1,11 @@
+name = "GeoReady"
+url = "https://geoready.dev/"
+category = "ai-visibility"
+blurb = "Audits whether AI crawlers can read a page, with an open-source engine."
+pricing = "freemium"
+free_tier = true
+open_source = true
+repo = "https://github.com/Auriti-Labs/geo-optimizer-skill"
+api = ""
+mcp_server = "https://geoready.dev/docs/mcp-server/"
+maintainer = false

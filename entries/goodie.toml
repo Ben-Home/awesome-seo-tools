@@ -1,0 +1,11 @@
+name = "Goodie"
+url = "https://higoodie.com/"
+category = "ai-visibility"
+blurb = "Monitors AI answers about a brand and suggests content changes."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = ""
+mcp_server = "https://higoodie.com/features/mcp/"
+maintainer = false

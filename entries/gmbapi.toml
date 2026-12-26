@@ -1,0 +1,11 @@
+name = "GMBapi"
+url = "https://gmbapi.com/"
+category = "local"
+blurb = "Manages many Google Business Profiles: edits, posts, reviews and local rankings."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = "https://docs.gmbapi.com/api-reference/introduction"
+mcp_server = ""
+maintainer = false
