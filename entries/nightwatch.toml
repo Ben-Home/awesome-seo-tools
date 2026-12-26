@@ -1,0 +1,11 @@
+name = "Nightwatch"
+url = "https://nightwatch.io/"
+category = "rank-tracking"
+blurb = "Tracks Google rankings by location and brand mentions in AI answers."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = "https://docs.nightwatch.io/en/collections/19821473-integrations-and-api"
+mcp_server = "https://nightwatch.io/seo-mcp/"
+maintainer = false

@@ -1,0 +1,11 @@
+name = "Nuxt LLMs"
+url = "https://github.com/nuxt-content/nuxt-llms"
+category = "llms-txt"
+blurb = "Module that builds /llms.txt for a Nuxt site, with sections you set in the config."
+pricing = "free"
+free_tier = true
+open_source = true
+repo = "https://github.com/nuxt-content/nuxt-llms"
+api = ""
+mcp_server = ""
+maintainer = false

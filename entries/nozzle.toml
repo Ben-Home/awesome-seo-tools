@@ -1,0 +1,11 @@
+name = "Nozzle"
+url = "https://nozzle.io/"
+category = "rank-tracking"
+blurb = "Parses whole result pages and measures share of voice against competitors."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = ""
+mcp_server = ""
+maintainer = false
