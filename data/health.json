@@ -1,0 +1,435 @@
+{
+  "checked": "2026-12-23",
+  "entries": {
+    "accuranker": {
+      "state": "ok"
+    },
+    "advanced-web-ranking": {
+      "state": "ok"
+    },
+    "advertools": {
+      "state": "ok"
+    },
+    "ahrefs": {
+      "state": "ok"
+    },
+    "aioseo": {
+      "state": "ok"
+    },
+    "alsoasked": {
+      "state": "ok"
+    },
+    "am-i-on-ai": {
+      "state": "ok"
+    },
+    "apple-business": {
+      "state": "ok"
+    },
+    "astro-llms-md": {
+      "state": "ok"
+    },
+    "backlinkscan": {
+      "state": "ok"
+    },
+    "bing-places-for-business": {
+      "state": "ok"
+    },
+    "bing-webmaster-tools": {
+      "state": "ok"
+    },
+    "bright-data-serp-api": {
+      "state": "ok"
+    },
+    "brightlocal": {
+      "state": "ok"
+    },
+    "buzzstream": {
+      "state": "ok"
+    },
+    "clearscope": {
+      "state": "ok"
+    },
+    "cognitiveseo": {
+      "state": "ok"
+    },
+    "dashword": {
+      "state": "ok"
+    },
+    "dataforseo": {
+      "state": "ok"
+    },
+    "debugbear": {
+      "state": "ok"
+    },
+    "elmo": {
+      "state": "ok"
+    },
+    "evertune": {
+      "state": "ok"
+    },
+    "extruct": {
+      "state": "ok"
+    },
+    "featured": {
+      "state": "ok"
+    },
+    "finseo": {
+      "state": "ok"
+    },
+    "frase": {
+      "state": "ok"
+    },
+    "gauge": {
+      "state": "ok"
+    },
+    "geo-aeo-tracker": {
+      "state": "ok"
+    },
+    "geoptie": {
+      "state": "ok"
+    },
+    "geoready": {
+      "state": "ok"
+    },
+    "gmb-everywhere": {
+      "state": "ok"
+    },
+    "gmbapi": {
+      "state": "ok"
+    },
+    "goodie": {
+      "state": "ok"
+    },
+    "google-analytics-mcp": {
+      "state": "ok"
+    },
+    "google-business-profile": {
+      "state": "ok"
+    },
+    "google-keyword-planner": {
+      "state": "ok"
+    },
+    "google-rich-results-test": {
+      "state": "ok"
+    },
+    "google-search-console": {
+      "state": "ok"
+    },
+    "google-trends": {
+      "state": "ok"
+    },
+    "grid-my-business": {
+      "state": "ok"
+    },
+    "hasdata": {
+      "state": "ok"
+    },
+    "hubspot-ai-search-grader": {
+      "state": "ok"
+    },
+    "jetoctopus": {
+      "state": "ok"
+    },
+    "json-ld-playground": {
+      "state": "ok"
+    },
+    "keyword-com": {
+      "state": "ok"
+    },
+    "keyword-insights": {
+      "state": "ok"
+    },
+    "keyword-tool": {
+      "state": "ok"
+    },
+    "keywords-everywhere": {
+      "state": "ok"
+    },
+    "keywords-people-use": {
+      "state": "ok"
+    },
+    "knowatoa": {
+      "state": "ok"
+    },
+    "known-agents": {
+      "state": "ok"
+    },
+    "librecrawl": {
+      "state": "ok"
+    },
+    "lighthouse": {
+      "state": "ok"
+    },
+    "linkchecker-pro": {
+      "state": "ok"
+    },
+    "linkody": {
+      "state": "ok"
+    },
+    "linkresearchtools": {
+      "state": "ok"
+    },
+    "linkstorm": {
+      "state": "ok"
+    },
+    "little-warden": {
+      "state": "ok"
+    },
+    "llm-docs-builder": {
+      "state": "ok"
+    },
+    "llm-pulse": {
+      "state": "ok"
+    },
+    "llms-txt-and-llms-full-txt-generator": {
+      "state": "ok"
+    },
+    "llms-txt-for-python": {
+      "state": "ok"
+    },
+    "llms-txt-php": {
+      "state": "ok"
+    },
+    "llms-txt-validator": {
+      "state": "ok"
+    },
+    "llmstxt-by-dotenvx": {
+      "state": "ok"
+    },
+    "local-dominator": {
+      "state": "ok"
+    },
+    "local-falcon": {
+      "state": "ok"
+    },
+    "localo": {
+      "state": "ok"
+    },
+    "majestic": {
+      "state": "ok"
+    },
+    "mangools": {
+      "state": "ok"
+    },
+    "mcp-gsc": {
+      "state": "ok"
+    },
+    "mcp-server-gsc": {
+      "state": "ok"
+    },
+    "mkdocs-llmstxt": {
+      "state": "ok"
+    },
+    "moz-pro": {
+      "state": "ok"
+    },
+    "neuronwriter": {
+      "state": "ok"
+    },
+    "nightwatch": {
+      "state": "ok"
+    },
+    "nozzle": {
+      "state": "ok"
+    },
+    "nuxt-llms": {
+      "state": "ok"
+    },
+    "nuxt-seo": {
+      "state": "ok"
+    },
+    "openseo": {
+      "state": "ok"
+    },
+    "openserp": {
+      "state": "ok"
+    },
+    "otterly-ai": {
+      "state": "ok"
+    },
+    "oxylabs-serp-scraper-api": {
+      "state": "ok"
+    },
+    "page-optimizer-pro": {
+      "state": "ok"
+    },
+    "pagespeed-insights": {
+      "state": "ok"
+    },
+    "peec-ai": {
+      "state": "ok"
+    },
+    "pitchbox": {
+      "state": "ok"
+    },
+    "pro-rank-tracker": {
+      "state": "ok"
+    },
+    "profound": {
+      "state": "ok"
+    },
+    "promptmonitor": {
+      "state": "ok"
+    },
+    "promptwatch": {
+      "state": "ok"
+    },
+    "questiondb": {
+      "state": "ok"
+    },
+    "rank-math": {
+      "state": "ok"
+    },
+    "rankscale": {
+      "state": "ok"
+    },
+    "ranktracker": {
+      "state": "ok"
+    },
+    "react-schemaorg": {
+      "state": "ok"
+    },
+    "schema-app": {
+      "state": "ok"
+    },
+    "schema-dev": {
+      "state": "ok"
+    },
+    "schema-dts": {
+      "state": "ok"
+    },
+    "schema-markup-generator-by-technicalseo-com": {
+      "state": "ok"
+    },
+    "schema-markup-validator": {
+      "state": "ok"
+    },
+    "schema-net": {
+      "state": "ok"
+    },
+    "schema-pro": {
+      "state": "ok"
+    },
+    "schema-structured-data-for-wp-amp": {
+      "state": "ok"
+    },
+    "screaming-frog-seo-spider": {
+      "state": "blocked",
+      "note": "HTTP 403"
+    },
+    "scrunch": {
+      "state": "ok"
+    },
+    "se-ranking": {
+      "state": "ok"
+    },
+    "se-visible": {
+      "state": "ok"
+    },
+    "semrush": {
+      "state": "ok"
+    },
+    "seo-gets": {
+      "state": "ok"
+    },
+    "seo-powersuite": {
+      "state": "ok"
+    },
+    "seobility": {
+      "state": "ok"
+    },
+    "seonaut": {
+      "state": "ok"
+    },
+    "seopress": {
+      "state": "ok"
+    },
+    "serpapi": {
+      "state": "ok"
+    },
+    "serpbear": {
+      "state": "ok"
+    },
+    "serpstack": {
+      "state": "ok"
+    },
+    "serpstat": {
+      "state": "ok"
+    },
+    "sistrix": {
+      "state": "ok"
+    },
+    "sitebulb": {
+      "state": "ok"
+    },
+    "siteone-crawler": {
+      "state": "ok"
+    },
+    "slim-seo": {
+      "state": "ok"
+    },
+    "spatie-schema-org": {
+      "state": "ok"
+    },
+    "squirrelscan": {
+      "state": "ok"
+    },
+    "starlight-llms-txt": {
+      "state": "ok"
+    },
+    "superlines": {
+      "state": "ok"
+    },
+    "surfer": {
+      "state": "ok"
+    },
+    "synup": {
+      "state": "ok"
+    },
+    "the-seo-framework": {
+      "state": "ok"
+    },
+    "trakkr": {
+      "state": "ok"
+    },
+    "uberall": {
+      "state": "ok"
+    },
+    "ubersuggest": {
+      "state": "ok"
+    },
+    "unlighthouse": {
+      "state": "ok"
+    },
+    "value-serp": {
+      "state": "ok"
+    },
+    "vitepress-plugin-llms": {
+      "state": "ok"
+    },
+    "website-llms-txt": {
+      "state": "ok"
+    },
+    "whitespark": {
+      "state": "ok"
+    },
+    "wordlift": {
+      "state": "ok"
+    },
+    "wordstream-free-keyword-tool": {
+      "state": "ok"
+    },
+    "writesonic": {
+      "state": "ok"
+    },
+    "yoast-seo": {
+      "state": "ok"
+    },
+    "zenserp": {
+      "state": "ok"
+    },
+    "ziptie": {
+      "state": "ok"
+    }
+  }
+}
