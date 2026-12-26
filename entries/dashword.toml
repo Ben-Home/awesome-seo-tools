@@ -1,0 +1,11 @@
+name = "Dashword"
+url = "https://www.dashword.com/"
+category = "content"
+blurb = "Lists terms, questions and a target length for a keyphrase, and scores your draft."
+pricing = "freemium"
+free_tier = true
+open_source = false
+repo = ""
+api = "https://www.dashword.com/api-docs"
+mcp_server = "https://www.dashword.com/mcp"
+maintainer = false
