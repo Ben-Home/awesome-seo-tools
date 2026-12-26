@@ -1,0 +1,11 @@
+name = "Rank Math"
+url = "https://rankmath.com/"
+category = "content"
+blurb = "WordPress plugin for meta tags, sitemaps, schema, redirects and rank tracking."
+pricing = "freemium"
+free_tier = true
+open_source = false
+repo = ""
+api = ""
+mcp_server = "https://rankmath.com/kb/mcp-tools/"
+maintainer = false

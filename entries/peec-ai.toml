@@ -1,0 +1,11 @@
+name = "Peec AI"
+url = "https://peec.ai/"
+category = "ai-visibility"
+blurb = "Tracks a brand's visibility, position and sources in AI answers for a set of prompts."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = ""
+mcp_server = "https://peec.ai/mcp"
+maintainer = false

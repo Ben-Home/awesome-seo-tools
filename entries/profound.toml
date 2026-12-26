@@ -1,0 +1,11 @@
+name = "Profound"
+url = "https://www.tryprofound.com/"
+category = "ai-visibility"
+blurb = "Enterprise platform that shows what customers ask AI and how it answers about a brand."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = ""
+mcp_server = "https://www.tryprofound.com/features/mcp"
+maintainer = false

@@ -1,0 +1,11 @@
+name = "Ranktracker"
+url = "https://www.ranktracker.com/"
+category = "rank-tracking"
+blurb = "Tracks positions, with a keyword finder, result page checks and site audits."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = ""
+mcp_server = ""
+maintainer = false

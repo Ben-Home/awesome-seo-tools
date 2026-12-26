@@ -1,0 +1,11 @@
+name = "Pitchbox"
+url = "https://pitchbox.com/"
+category = "backlinks"
+blurb = "Outreach platform for link building, from finding prospects to follow-up e-mails."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = "https://pitchbox.com/developer-api/"
+mcp_server = ""
+maintainer = false

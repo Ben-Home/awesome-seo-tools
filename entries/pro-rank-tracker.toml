@@ -1,0 +1,11 @@
+name = "Pro Rank Tracker"
+url = "https://proranktracker.com/"
+category = "rank-tracking"
+blurb = "Daily top 100 positions in search engines and AI answers, with reports for clients."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = "https://proranktracker.com/serp-api"
+mcp_server = "https://proranktracker.com/mcp-server"
+maintainer = false

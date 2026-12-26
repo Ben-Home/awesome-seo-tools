@@ -1,0 +1,11 @@
+name = "Rankscale"
+url = "https://rankscale.ai/"
+category = "ai-visibility"
+blurb = "Compares brands across AI engines by prompt, country and language."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = "https://rankscale.ai/api"
+mcp_server = "https://rankscale.ai/mcp"
+maintainer = false

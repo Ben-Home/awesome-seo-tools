@@ -1,0 +1,11 @@
+name = "Schema.dev"
+url = "https://schema.dev/"
+category = "schema"
+blurb = "Chrome extension that builds markup by point and click, with a tester and a deployer."
+pricing = "free"
+free_tier = true
+open_source = false
+repo = ""
+api = ""
+mcp_server = ""
+maintainer = false

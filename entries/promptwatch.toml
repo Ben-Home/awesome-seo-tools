@@ -1,0 +1,11 @@
+name = "Promptwatch"
+url = "https://promptwatch.com/"
+category = "ai-visibility"
+blurb = "Follows prompts by country, records AI crawler visits and audits pages."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = "https://promptwatch.com/docs"
+mcp_server = "https://promptwatch.com/integrations/mcp"
+maintainer = false
