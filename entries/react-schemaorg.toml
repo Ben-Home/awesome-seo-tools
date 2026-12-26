@@ -1,0 +1,11 @@
+name = "react-schemaorg"
+url = "https://github.com/google/react-schemaorg"
+category = "schema"
+blurb = "React component that puts type-checked JSON-LD into a page."
+pricing = "free"
+free_tier = true
+open_source = true
+repo = "https://github.com/google/react-schemaorg"
+api = ""
+mcp_server = ""
+maintainer = false

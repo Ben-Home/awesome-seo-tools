@@ -1,0 +1,11 @@
+name = "Schema App"
+url = "https://www.schemaapp.com/"
+category = "schema"
+blurb = "Enterprise platform that manages structured data and a content knowledge graph."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = ""
+mcp_server = ""
+maintainer = false
