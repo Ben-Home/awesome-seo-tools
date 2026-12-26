@@ -1,0 +1,11 @@
+name = "SerpApi"
+url = "https://serpapi.com/"
+category = "apis-mcp"
+blurb = "Returns results from Google and many other engines as JSON."
+pricing = "freemium"
+free_tier = true
+open_source = false
+repo = ""
+api = "https://serpapi.com/search-api"
+mcp_server = "https://serpapi.com/integrations/mcp"
+maintainer = false

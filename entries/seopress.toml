@@ -1,0 +1,11 @@
+name = "SEOPress"
+url = "https://www.seopress.org/"
+category = "content"
+blurb = "WordPress plugin for titles, schema, sitemaps, redirects and AI-written metadata."
+pricing = "freemium"
+free_tier = true
+open_source = false
+repo = ""
+api = ""
+mcp_server = ""
+maintainer = false

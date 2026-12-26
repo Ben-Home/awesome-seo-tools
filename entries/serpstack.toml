@@ -1,0 +1,11 @@
+name = "serpstack"
+url = "https://serpstack.com/"
+category = "apis-mcp"
+blurb = "Google results as JSON; the free plan covers 100 searches a month for non-commercial use."
+pricing = "freemium"
+free_tier = true
+open_source = false
+repo = ""
+api = "https://serpstack.com/documentation"
+mcp_server = ""
+maintainer = false
