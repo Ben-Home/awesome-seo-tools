@@ -1,0 +1,11 @@
+name = "Seobility"
+url = "https://www.seobility.net/en/"
+category = "technical-audit"
+blurb = "Site audits, rank tracking and backlink checks; the free account covers one project."
+pricing = "freemium"
+free_tier = true
+open_source = false
+repo = ""
+api = ""
+mcp_server = "https://www.seobility.net/en/seo-mcp/"
+maintainer = false

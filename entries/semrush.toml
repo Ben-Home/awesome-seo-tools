@@ -1,0 +1,11 @@
+name = "Semrush"
+url = "https://www.semrush.com/"
+category = "keyword-research"
+blurb = "Suite for keyword and competitor research, site audits, rank tracking and AI prompt tracking."
+pricing = "freemium"
+free_tier = true
+open_source = false
+repo = ""
+api = "https://developer.semrush.com/api/"
+mcp_server = "https://www.semrush.com/mcp/"
+maintainer = false
