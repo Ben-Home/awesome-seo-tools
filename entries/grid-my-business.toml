@@ -1,0 +1,11 @@
+name = "Grid My Business"
+url = "https://gridmybusiness.com/"
+category = "local"
+blurb = "Geo-grid scans that show where a business and its competitors rank on the map."
+pricing = "freemium"
+free_tier = true
+open_source = false
+repo = ""
+api = ""
+mcp_server = "https://docs.gridmybusiness.com/mcp"
+maintainer = false

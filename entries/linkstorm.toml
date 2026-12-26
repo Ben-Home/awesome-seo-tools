@@ -1,0 +1,11 @@
+name = "LinkStorm"
+url = "https://linkstorm.io/"
+category = "backlinks"
+blurb = "Suggests internal links and anchor texts for the pages of your site."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = ""
+mcp_server = ""
+maintainer = false

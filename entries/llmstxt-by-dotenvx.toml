@@ -1,0 +1,11 @@
+name = "llmstxt by dotenvx"
+url = "https://github.com/dotenvx/llmstxt"
+category = "llms-txt"
+blurb = "Command line tool that turns a sitemap.xml into an llms.txt file."
+pricing = "free"
+free_tier = true
+open_source = true
+repo = "https://github.com/dotenvx/llmstxt"
+api = ""
+mcp_server = ""
+maintainer = false

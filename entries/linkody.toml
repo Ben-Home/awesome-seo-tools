@@ -1,0 +1,11 @@
+name = "Linkody"
+url = "https://www.linkody.com/"
+category = "backlinks"
+blurb = "Monitors backlinks and sends an alert when a link is gained or lost."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = "https://www.linkody.com/api/v1"
+mcp_server = ""
+maintainer = false

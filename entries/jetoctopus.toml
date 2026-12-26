@@ -1,0 +1,11 @@
+name = "JetOctopus"
+url = "https://jetoctopus.com/"
+category = "technical-audit"
+blurb = "Crawler and log file analysis for large sites, joined with Search Console data."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = ""
+mcp_server = "https://jetoctopus.com/mcp/"
+maintainer = false

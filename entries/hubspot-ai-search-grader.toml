@@ -1,0 +1,11 @@
+name = "HubSpot AI Search Grader"
+url = "https://www.hubspot.com/ai-search-grader"
+category = "ai-visibility"
+blurb = "One-time report on how ChatGPT, Perplexity and Gemini describe a brand, without an account."
+pricing = "free"
+free_tier = true
+open_source = false
+repo = ""
+api = ""
+mcp_server = ""
+maintainer = false

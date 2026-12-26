@@ -1,0 +1,11 @@
+name = "Keyword Insights"
+url = "https://www.keywordinsights.ai/"
+category = "keyword-research"
+blurb = "Groups keywords into topic clusters and turns them into content briefs."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = "https://docs.keywordinsights.ai/api/how-to-use-the-public-api"
+mcp_server = ""
+maintainer = false

@@ -1,0 +1,11 @@
+name = "LLMs.txt and LLMs-Full.txt Generator"
+url = "https://wordpress.org/plugins/llms-full-txt-generator/"
+category = "llms-txt"
+blurb = "WordPress plugin that writes both files from posts, pages and custom post types."
+pricing = "free"
+free_tier = true
+open_source = false
+repo = ""
+api = ""
+mcp_server = ""
+maintainer = false

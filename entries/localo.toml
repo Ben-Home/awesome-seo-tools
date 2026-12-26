@@ -1,0 +1,11 @@
+name = "Localo"
+url = "https://localo.com/"
+category = "local"
+blurb = "Tracks local rankings and plans tasks, posts and review replies for a Google profile."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = ""
+mcp_server = "https://localo.com/mcp"
+maintainer = false

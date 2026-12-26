@@ -1,0 +1,11 @@
+name = "JSON-LD Playground"
+url = "https://json-ld.org/playground/"
+category = "schema"
+blurb = "Expands, compacts and frames JSON-LD in the browser to show how processors read it."
+pricing = "free"
+free_tier = true
+open_source = true
+repo = "https://github.com/json-ld/json-ld.org"
+api = ""
+mcp_server = ""
+maintainer = false

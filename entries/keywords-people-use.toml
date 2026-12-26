@@ -1,0 +1,11 @@
+name = "Keywords People Use"
+url = "https://keywordspeopleuse.com/"
+category = "keyword-research"
+blurb = "Finds questions from People Also Ask, autocomplete and forums."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = "https://help.keywordspeopleuse.com/knowledge-base/api/"
+mcp_server = "https://keywordspeopleuse.com/mcp-server"
+maintainer = false

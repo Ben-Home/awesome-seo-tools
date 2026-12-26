@@ -1,0 +1,11 @@
+name = "llms-txt-php"
+url = "https://github.com/raphaelstolt/llms-txt-php"
+category = "llms-txt"
+blurb = "Library that creates, reads and validates llms.txt files."
+pricing = "free"
+free_tier = true
+open_source = true
+repo = "https://github.com/raphaelstolt/llms-txt-php"
+api = ""
+mcp_server = ""
+maintainer = false

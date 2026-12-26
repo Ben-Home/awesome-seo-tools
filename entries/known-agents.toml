@@ -1,0 +1,11 @@
+name = "Known Agents"
+url = "https://knownagents.com/"
+category = "ai-visibility"
+blurb = "Shows which AI crawlers and agents visit your site, and helps you control them."
+pricing = "freemium"
+free_tier = true
+open_source = false
+repo = ""
+api = "https://knownagents.com/docs/analytics/rest-api"
+mcp_server = ""
+maintainer = false

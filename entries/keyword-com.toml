@@ -1,0 +1,11 @@
+name = "Keyword.com"
+url = "https://keyword.com/"
+category = "rank-tracking"
+blurb = "Tracks Google rankings, AI Overviews and local results for agencies."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = "https://keyword.com/docs/"
+mcp_server = "https://keyword.com/mcp/"
+maintainer = false

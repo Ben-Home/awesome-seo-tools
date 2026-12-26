@@ -1,0 +1,11 @@
+name = "Google Trends"
+url = "https://trends.google.com/trends/"
+category = "keyword-research"
+blurb = "Shows how search interest in a topic changes over time and by region."
+pricing = "free"
+free_tier = true
+open_source = false
+repo = ""
+api = "https://developers.google.com/search/apis/trends"
+mcp_server = ""
+maintainer = false
