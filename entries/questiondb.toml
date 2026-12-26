@@ -1,0 +1,11 @@
+name = "QuestionDB"
+url = "https://questiondb.io/"
+category = "keyword-research"
+blurb = "Finds the questions people ask about a topic on Reddit, Quora and Google."
+pricing = "freemium"
+free_tier = true
+open_source = false
+repo = ""
+api = ""
+mcp_server = ""
+maintainer = false
