@@ -1,0 +1,11 @@
+name = "mcp-gsc"
+url = "https://github.com/AminForou/mcp-gsc"
+category = "apis-mcp"
+blurb = "Connects an AI assistant to your Google Search Console data."
+pricing = "free"
+free_tier = true
+open_source = true
+repo = "https://github.com/AminForou/mcp-gsc"
+api = ""
+mcp_server = "https://github.com/AminForou/mcp-gsc"
+maintainer = false
