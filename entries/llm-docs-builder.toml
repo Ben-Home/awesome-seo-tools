@@ -1,0 +1,11 @@
+name = "llm-docs-builder"
+url = "https://github.com/mensfeld/llm-docs-builder"
+category = "llms-txt"
+blurb = "Ruby tool that shortens Markdown docs for language models and writes llms.txt."
+pricing = "free"
+free_tier = true
+open_source = true
+repo = "https://github.com/mensfeld/llm-docs-builder"
+api = ""
+mcp_server = ""
+maintainer = false

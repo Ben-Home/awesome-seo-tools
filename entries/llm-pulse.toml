@@ -1,0 +1,11 @@
+name = "LLM Pulse"
+url = "https://llmpulse.ai/"
+category = "ai-visibility"
+blurb = "Weekly or monthly tracking of brand mentions, sentiment and share of voice in AI answers."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = "https://llmpulse.ai/api-docs"
+mcp_server = "https://llmpulse.ai/features/api-access"
+maintainer = false

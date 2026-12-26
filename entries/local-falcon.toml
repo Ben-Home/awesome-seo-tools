@@ -1,0 +1,11 @@
+name = "Local Falcon"
+url = "https://www.localfalcon.com/"
+category = "local"
+blurb = "Shows map rankings on a grid of points around a business, and in AI answers."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = "https://docs.localfalcon.com/"
+mcp_server = "https://www.localfalcon.com/features/mcp"
+maintainer = false

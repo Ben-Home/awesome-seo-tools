@@ -1,0 +1,11 @@
+name = "llms-txt for Python"
+url = "https://github.com/AnswerDotAI/llms-txt"
+category = "llms-txt"
+blurb = "Parser and command line tool from the authors of the proposal."
+pricing = "free"
+free_tier = true
+open_source = true
+repo = "https://github.com/AnswerDotAI/llms-txt"
+api = ""
+mcp_server = ""
+maintainer = false

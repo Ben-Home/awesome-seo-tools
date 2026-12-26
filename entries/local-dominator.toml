@@ -1,0 +1,11 @@
+name = "Local Dominator"
+url = "https://localdominator.co/"
+category = "local"
+blurb = "Grid scans of Google Maps rankings, with tracking in AI search engines."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = "https://backend.localdominator.co/reference"
+mcp_server = "https://help.localdominator.co/articles/connect-local-dominator-claude/"
+maintainer = false
