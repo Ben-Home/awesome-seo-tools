@@ -1,0 +1,11 @@
+name = "Gauge"
+url = "https://www.withgauge.com/"
+category = "ai-visibility"
+blurb = "Tests how AI search and coding agents choose and use a developer tool."
+pricing = "freemium"
+free_tier = true
+open_source = false
+repo = ""
+api = ""
+mcp_server = "https://www.withgauge.com/mcp/"
+maintainer = false

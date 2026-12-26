@@ -1,0 +1,11 @@
+name = "GEO/AEO Tracker"
+url = "https://github.com/danishashko/geo-aeo-tracker"
+category = "ai-visibility"
+blurb = "Self-hosted prompt tracker for ChatGPT, Gemini and Google AI Mode; needs your own API keys."
+pricing = "free"
+free_tier = true
+open_source = true
+repo = "https://github.com/danishashko/geo-aeo-tracker"
+api = ""
+mcp_server = "https://github.com/danishashko/geo-aeo-tracker"
+maintainer = false

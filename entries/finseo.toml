@@ -1,0 +1,11 @@
+name = "Finseo"
+url = "https://www.finseo.ai/"
+category = "ai-visibility"
+blurb = "Tracks brand mentions and citations in AI answers, with bot traffic data."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = "https://www.finseo.ai/developers/api"
+mcp_server = "https://www.finseo.ai/developers/mcp"
+maintainer = false

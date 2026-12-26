@@ -1,0 +1,11 @@
+name = "extruct"
+url = "https://github.com/scrapinghub/extruct"
+category = "schema"
+blurb = "Python library that reads JSON-LD, Microdata, RDFa and Open Graph data from HTML."
+pricing = "free"
+free_tier = true
+open_source = true
+repo = "https://github.com/scrapinghub/extruct"
+api = ""
+mcp_server = ""
+maintainer = false
