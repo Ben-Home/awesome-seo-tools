@@ -1,0 +1,11 @@
+name = "The SEO Framework"
+url = "https://theseoframework.com/"
+category = "content"
+blurb = "WordPress plugin that writes titles, descriptions and sitemaps, without ads or tracking."
+pricing = "freemium"
+free_tier = true
+open_source = true
+repo = "https://github.com/sybrew/the-seo-framework"
+api = ""
+mcp_server = ""
+maintainer = false

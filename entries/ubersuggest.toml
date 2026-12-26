@@ -1,0 +1,11 @@
+name = "Ubersuggest"
+url = "https://ubersuggest.com/en"
+category = "keyword-research"
+blurb = "Keyword ideas, competitor research and site audits in one web app."
+pricing = "freemium"
+free_tier = true
+open_source = false
+repo = ""
+api = ""
+mcp_server = "https://ubersuggest.com/en/mcp"
+maintainer = false

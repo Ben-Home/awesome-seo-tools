@@ -1,0 +1,11 @@
+name = "Yoast SEO"
+url = "https://yoast.com/wordpress/plugins/seo/"
+category = "content"
+blurb = "WordPress plugin for titles, meta descriptions, sitemaps, schema and readability checks."
+pricing = "freemium"
+free_tier = true
+open_source = true
+repo = "https://github.com/Yoast/wordpress-seo"
+api = ""
+mcp_server = ""
+maintainer = false

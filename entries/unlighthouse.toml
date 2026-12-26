@@ -1,0 +1,11 @@
+name = "Unlighthouse"
+url = "https://unlighthouse.dev/"
+category = "technical-audit"
+blurb = "Runs static checks or full Lighthouse audits on every page of a site."
+pricing = "free"
+free_tier = true
+open_source = true
+repo = "https://github.com/harlan-zw/unlighthouse"
+api = ""
+mcp_server = "https://unlighthouse.dev/v1/integrations/mcp"
+maintainer = false

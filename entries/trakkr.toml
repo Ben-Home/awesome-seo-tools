@@ -1,0 +1,11 @@
+name = "Trakkr"
+url = "https://trakkr.ai/"
+category = "ai-visibility"
+blurb = "Follows visibility and citations across eight AI models, with AI crawler and traffic data."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = "https://trakkr.ai/learn/api"
+mcp_server = "https://trakkr.ai/mcp"
+maintainer = false

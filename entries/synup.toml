@@ -1,0 +1,11 @@
+name = "Synup"
+url = "https://synup.com/"
+category = "local"
+blurb = "Manages listings, reviews and posts for many locations, with an AI agent."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = "https://synup.com/developers/"
+mcp_server = "https://synup.com/products/mcp"
+maintainer = false

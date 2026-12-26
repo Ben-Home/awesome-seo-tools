@@ -1,0 +1,11 @@
+name = "Website LLMs.txt"
+url = "https://wordpress.org/plugins/website-llms-txt/"
+category = "llms-txt"
+blurb = "WordPress plugin that generates and serves llms.txt."
+pricing = "free"
+free_tier = true
+open_source = false
+repo = ""
+api = ""
+mcp_server = ""
+maintainer = false
