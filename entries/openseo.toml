@@ -1,0 +1,11 @@
+name = "OpenSEO"
+url = "https://openseo.so/"
+category = "keyword-research"
+blurb = "Self-hosted or cloud suite for keywords, backlinks, rank tracking and site audits."
+pricing = "freemium"
+free_tier = true
+open_source = true
+repo = "https://github.com/every-app/open-seo"
+api = ""
+mcp_server = "https://openseo.so/docs/mcp"
+maintainer = false

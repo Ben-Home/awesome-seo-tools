@@ -1,0 +1,11 @@
+name = "Oxylabs SERP Scraper API"
+url = "https://oxylabs.io/products/web-api/scrape/serp"
+category = "apis-mcp"
+blurb = "Parsed organic and paid search results by location, priced per 1,000 results."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = "https://developers.oxylabs.io/products/web-scraper-api"
+mcp_server = "https://github.com/oxylabs/oxylabs-mcp"
+maintainer = false
