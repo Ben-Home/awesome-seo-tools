@@ -1,0 +1,11 @@
+name = "advertools"
+url = "https://advertools.readthedocs.io/en/master/"
+category = "apis-mcp"
+blurb = "Python package for crawling, sitemaps, robots.txt, log files and keyword lists."
+pricing = "free"
+free_tier = true
+open_source = true
+repo = "https://github.com/eliasdabbas/advertools"
+api = ""
+mcp_server = ""
+maintainer = false

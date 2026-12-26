@@ -1,0 +1,11 @@
+name = "AlsoAsked"
+url = "https://alsoasked.com/"
+category = "keyword-research"
+blurb = "Maps the People Also Ask questions that Google shows for a search."
+pricing = "freemium"
+free_tier = true
+open_source = false
+repo = ""
+api = "https://developers.alsoasked.com/"
+mcp_server = "https://help.alsoasked.com/en/articles/16004475-how-do-i-connect-alsoasked-to-my-ai-assistant-with-mcp"
+maintainer = false
