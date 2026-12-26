@@ -1,0 +1,11 @@
+name = "Google Keyword Planner"
+url = "https://business.google.com/en-all/ad-tools/keyword-planner/"
+category = "keyword-research"
+blurb = "Keyword ideas with search volume and bid estimates; needs a Google Ads account."
+pricing = "free"
+free_tier = true
+open_source = false
+repo = ""
+api = ""
+mcp_server = ""
+maintainer = false

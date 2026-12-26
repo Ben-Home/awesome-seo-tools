@@ -1,0 +1,11 @@
+name = "Google Search Console"
+url = "https://search.google.com/search-console/about"
+category = "technical-audit"
+blurb = "Shows how Google crawls and indexes your site, and which searches bring clicks."
+pricing = "free"
+free_tier = true
+open_source = false
+repo = ""
+api = "https://developers.google.com/webmaster-tools/v1/api_reference_index"
+mcp_server = ""
+maintainer = false

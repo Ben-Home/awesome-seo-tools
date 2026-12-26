@@ -1,0 +1,11 @@
+name = "HasData"
+url = "https://hasdata.com/"
+category = "apis-mcp"
+blurb = "Scraper APIs for Google results, maps and web pages, with 1,000 free credits a month."
+pricing = "freemium"
+free_tier = true
+open_source = false
+repo = ""
+api = "https://docs.hasdata.com/introduction"
+mcp_server = "https://docs.hasdata.com/mcp"
+maintainer = false

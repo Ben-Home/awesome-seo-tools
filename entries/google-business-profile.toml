@@ -1,0 +1,11 @@
+name = "Google Business Profile"
+url = "https://business.google.com/us/business-profile/"
+category = "local"
+blurb = "Google's editor for how a business appears on Search and Maps, including reviews."
+pricing = "free"
+free_tier = true
+open_source = false
+repo = ""
+api = "https://developers.google.com/my-business"
+mcp_server = ""
+maintainer = false
