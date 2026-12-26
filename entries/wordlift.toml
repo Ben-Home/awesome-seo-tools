@@ -1,0 +1,11 @@
+name = "WordLift"
+url = "https://wordlift.io/"
+category = "schema"
+blurb = "Builds a knowledge graph from your content and adds structured data to the pages."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = "https://docs.wordlift.io/"
+mcp_server = ""
+maintainer = false

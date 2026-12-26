@@ -1,0 +1,11 @@
+name = "WordStream Free Keyword Tool"
+url = "https://www.wordstream.com/keywords"
+category = "keyword-research"
+blurb = "Suggests keywords for a term or a website, with volume, competition and CPC."
+pricing = "free"
+free_tier = true
+open_source = false
+repo = ""
+api = ""
+mcp_server = ""
+maintainer = false

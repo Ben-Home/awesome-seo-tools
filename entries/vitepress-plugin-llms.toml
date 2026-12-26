@@ -1,0 +1,11 @@
+name = "vitepress-plugin-llms"
+url = "https://github.com/okineadev/vitepress-plugin-llms"
+category = "llms-txt"
+blurb = "Writes llms.txt files and Markdown pages for a VitePress site."
+pricing = "free"
+free_tier = true
+open_source = true
+repo = "https://github.com/okineadev/vitepress-plugin-llms"
+api = ""
+mcp_server = ""
+maintainer = false

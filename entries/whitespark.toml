@@ -1,0 +1,11 @@
+name = "Whitespark"
+url = "https://whitespark.ca/"
+category = "local"
+blurb = "Finds citation sources, tracks local rankings and collects reviews."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = ""
+mcp_server = ""
+maintainer = false

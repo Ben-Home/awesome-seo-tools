@@ -1,0 +1,11 @@
+name = "ZipTie"
+url = "https://ziptie.ai/"
+category = "ai-visibility"
+blurb = "Monitors prompts in AI Overviews, AI Mode, ChatGPT and Perplexity; the price follows usage."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = "https://docs.ziptie.ai/"
+mcp_server = "https://ziptie.ai/mcp/"
+maintainer = false

@@ -1,0 +1,11 @@
+name = "Writesonic"
+url = "https://writesonic.com/"
+category = "ai-visibility"
+blurb = "Tracks mentions and sentiment in AI answers, and writes content to close gaps."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = "https://apidocs.writesonic.com/"
+mcp_server = "https://writesonic.com/mcp"
+maintainer = false

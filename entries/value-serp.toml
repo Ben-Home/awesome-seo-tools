@@ -1,0 +1,11 @@
+name = "Value SERP"
+url = "https://trajectdata.com/serp/value-serp-api/"
+category = "apis-mcp"
+blurb = "Google results by location through an API, with batches and pay-as-you-go prices."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = "https://docs.trajectdata.com/valueserp"
+mcp_server = ""
+maintainer = false

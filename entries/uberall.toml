@@ -1,0 +1,11 @@
+name = "Uberall"
+url = "https://uberall.com/en-us"
+category = "local"
+blurb = "Listings, reviews and location pages for companies with many branches."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = ""
+mcp_server = "https://uberall.com/en-us/mcp"
+maintainer = false

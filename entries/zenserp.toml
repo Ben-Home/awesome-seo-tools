@@ -1,0 +1,11 @@
+name = "Zenserp"
+url = "https://zenserp.com/"
+category = "apis-mcp"
+blurb = "Google results as JSON; the free plan covers 50 searches a month."
+pricing = "freemium"
+free_tier = true
+open_source = false
+repo = ""
+api = "https://app.zenserp.com/documentation"
+mcp_server = ""
+maintainer = false
