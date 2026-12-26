@@ -1,0 +1,15 @@
+# Hosts with many products. Here one entry per page is allowed, not one per host.
+bing.com
+business.google.com
+chromewebstore.google.com
+classic.drupal.org
+codeberg.org
+developer.chrome.com
+developers.google.com
+drupal.org
+github.com
+gitlab.com
+npmjs.com
+pypi.org
+search.google.com
+wordpress.org

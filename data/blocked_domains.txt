@@ -1,0 +1,40 @@
+# Shorteners
+bit.ly
+tinyurl.com
+t.co
+goo.gl
+ow.ly
+is.gd
+buff.ly
+rebrand.ly
+cutt.ly
+shorturl.at
+lnkd.in
+linktr.ee
+# Affiliate and redirect domains
+amzn.to
+anrdoezrs.net
+awin1.com
+clickbank.net
+dpbolvw.net
+geni.us
+go.skimresources.com
+grsm.io
+jdoqocy.com
+kqzyfj.com
+prf.hn
+pxf.io
+redirectingat.com
+shareasale.com
+sjv.io
+tkqlhce.com
+# Directories and marketplaces: link the tool itself
+alternativeto.net
+capterra.com
+fiverr.com
+futurepedia.io
+g2.com
+producthunt.com
+theresanaiforthat.com
+toolify.ai
+upwork.com

@@ -1,0 +1,51 @@
+# Order here is the order in the README.
+
+[[category]]
+id = "keyword-research"
+title = "Keyword Research"
+intro = "Find the words and questions people search for, with volumes and difficulty."
+
+[[category]]
+id = "rank-tracking"
+title = "Rank Tracking"
+intro = "Follow your positions in search engines over time."
+
+[[category]]
+id = "technical-audit"
+title = "Technical Audit"
+intro = "Crawl a site and test its speed, indexing and code."
+
+[[category]]
+id = "backlinks"
+title = "Backlinks and Outreach"
+intro = "See who links to a site, watch your links and ask for new ones. Shops that sell links are not listed."
+
+[[category]]
+id = "content"
+title = "Content and On-Page SEO"
+intro = "Plan, write and grade pages, and manage their meta tags."
+
+[[category]]
+id = "local"
+title = "Local SEO"
+intro = "Manage business listings and see how a location ranks on the map."
+
+[[category]]
+id = "ai-visibility"
+title = "AI Visibility"
+intro = "See if AI assistants mention a brand, what they say and which pages they cite. Answers change from run to run, so read the numbers as samples."
+
+[[category]]
+id = "llms-txt"
+title = "llms.txt"
+intro = "The llms.txt file is [a proposal](https://llmstxt.org), not a standard. Google's [page on AI features](https://developers.google.com/search/docs/appearance/ai-features) says that you do not need such files for Google Search, because \"Google Search itself doesn't use them\" (read on 2026-12-23)."
+
+[[category]]
+id = "schema"
+title = "Schema and Structured Data"
+intro = "Write, add and test schema.org markup."
+
+[[category]]
+id = "apis-mcp"
+title = "APIs and MCP Servers"
+intro = "Search data for your own code, and servers that connect an AI assistant to it. Many tools in the other groups also have an API or an MCP server."
