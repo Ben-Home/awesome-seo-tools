@@ -1,0 +1,11 @@
+name = "Lighthouse"
+url = "https://developer.chrome.com/docs/lighthouse/overview"
+category = "technical-audit"
+blurb = "Audits one page for speed, accessibility and SEO, in Chrome or on the command line."
+pricing = "free"
+free_tier = true
+open_source = true
+repo = "https://github.com/GoogleChrome/lighthouse"
+api = ""
+mcp_server = ""
+maintainer = false

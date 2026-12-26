@@ -1,0 +1,11 @@
+name = "Keywords Everywhere"
+url = "https://keywordseverywhere.com/"
+category = "keyword-research"
+blurb = "Browser extension that shows search volume, CPC and trends next to Google, YouTube and Amazon results."
+pricing = "freemium"
+free_tier = true
+open_source = false
+repo = ""
+api = "https://keywordseverywhere.com/api-documentation.html"
+mcp_server = "https://keywordseverywhere.com/mcp.html"
+maintainer = false

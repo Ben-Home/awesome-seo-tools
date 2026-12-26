@@ -1,0 +1,11 @@
+name = "Keyword Tool"
+url = "https://keywordtool.io/"
+category = "keyword-research"
+blurb = "Collects search suggestions from Google, YouTube, Amazon and other sites; volumes are in the paid plans."
+pricing = "freemium"
+free_tier = true
+open_source = false
+repo = ""
+api = "https://keywordtool.io/api"
+mcp_server = "https://keywordtool.io/mcp"
+maintainer = false

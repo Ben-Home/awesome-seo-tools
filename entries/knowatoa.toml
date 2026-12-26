@@ -1,0 +1,11 @@
+name = "Knowatoa"
+url = "https://knowatoa.com/"
+category = "ai-visibility"
+blurb = "Reports for agencies on what AI assistants say about each client."
+pricing = "freemium"
+free_tier = true
+open_source = false
+repo = ""
+api = "https://knowatoa.com/ai-visibility-api"
+mcp_server = "https://knowatoa.com/features/mcp"
+maintainer = false

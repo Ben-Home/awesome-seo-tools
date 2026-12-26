@@ -1,0 +1,11 @@
+name = "LibreCrawl"
+url = "https://librecrawl.com/"
+category = "technical-audit"
+blurb = "Self-hosted crawler with JavaScript rendering and no limit on URLs."
+pricing = "free"
+free_tier = true
+open_source = true
+repo = "https://github.com/PhialsBasement/LibreCrawl"
+api = "https://librecrawl.com/api/docs/"
+mcp_server = ""
+maintainer = false
