@@ -1,0 +1,11 @@
+name = "SISTRIX"
+url = "https://www.sistrix.com/"
+category = "rank-tracking"
+blurb = "Follows a domain's Visibility Index in Google over time, and rankings on Amazon."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = "https://www.sistrix.com/api/"
+mcp_server = ""
+maintainer = false

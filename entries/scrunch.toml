@@ -1,0 +1,11 @@
+name = "Scrunch"
+url = "https://scrunch.com/"
+category = "ai-visibility"
+blurb = "Monitors a brand in AI search and serves pages made for AI agents."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = ""
+mcp_server = ""
+maintainer = false

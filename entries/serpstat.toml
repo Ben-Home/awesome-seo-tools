@@ -1,0 +1,11 @@
+name = "Serpstat"
+url = "https://serpstat.com/"
+category = "rank-tracking"
+blurb = "Rank tracking, keyword research, backlinks and site audits in one account."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = "https://serpstat.com/api/"
+mcp_server = ""
+maintainer = false

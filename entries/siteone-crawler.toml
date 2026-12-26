@@ -1,0 +1,11 @@
+name = "SiteOne Crawler"
+url = "https://crawler.siteone.io/"
+category = "technical-audit"
+blurb = "Crawls a site and writes an HTML audit report, an offline copy or Markdown files."
+pricing = "free"
+free_tier = true
+open_source = true
+repo = "https://github.com/janreges/siteone-crawler"
+api = ""
+mcp_server = ""
+maintainer = false

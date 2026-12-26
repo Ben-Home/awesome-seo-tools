@@ -1,0 +1,11 @@
+name = "Surfer"
+url = "https://surfer.ai/"
+category = "content"
+blurb = "Content editor with guidelines for each keyword, page audits and an AI answer tracker."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = "https://devs.surferseo.com/api/overview"
+mcp_server = "https://surfer.ai/mcp/"
+maintainer = false

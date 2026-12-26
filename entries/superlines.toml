@@ -1,0 +1,11 @@
+name = "Superlines"
+url = "https://www.superlines.io/"
+category = "ai-visibility"
+blurb = "Share of voice, citations and competitors in AI answers, for marketing teams."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = "https://www.superlines.io/platform/mcp-api"
+mcp_server = "https://www.superlines.io/platform/mcp-api"
+maintainer = false

@@ -1,0 +1,11 @@
+name = "SEO Gets"
+url = "https://seogets.com/"
+category = "rank-tracking"
+blurb = "Dashboard for Google Search Console data, with content groups and topic clusters."
+pricing = "freemium"
+free_tier = true
+open_source = false
+repo = ""
+api = ""
+mcp_server = "https://seogets.com/features/mcp"
+maintainer = false

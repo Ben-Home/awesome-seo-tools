@@ -1,0 +1,11 @@
+name = "SerpBear"
+url = "https://docs.serpbear.com/"
+category = "rank-tracking"
+blurb = "Self-hosted tracker for Google positions that e-mails you when they change."
+pricing = "free"
+free_tier = true
+open_source = true
+repo = "https://github.com/towfiqi/serpbear"
+api = "https://docs.serpbear.com/miscellaneous/api-documentation"
+mcp_server = ""
+maintainer = false

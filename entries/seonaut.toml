@@ -1,0 +1,11 @@
+name = "SEOnaut"
+url = "https://seonaut.org/"
+category = "technical-audit"
+blurb = "Scans a site for broken links, redirect problems and missing or duplicate meta tags."
+pricing = "free"
+free_tier = true
+open_source = true
+repo = "https://github.com/StJudeWasHere/seonaut"
+api = ""
+mcp_server = ""
+maintainer = false

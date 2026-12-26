@@ -1,0 +1,11 @@
+name = "Sitebulb"
+url = "https://sitebulb.com/"
+category = "technical-audit"
+blurb = "Desktop and cloud crawler for site audits, with hints that explain each issue."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = ""
+mcp_server = "https://sitebulb.com/mcp/"
+maintainer = false
