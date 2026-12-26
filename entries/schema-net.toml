@@ -1,0 +1,11 @@
+name = "Schema.NET"
+url = "https://github.com/RehanSaeed/Schema.NET"
+category = "schema"
+blurb = "C# classes for schema.org types that turn into JSON-LD."
+pricing = "free"
+free_tier = true
+open_source = true
+repo = "https://github.com/RehanSaeed/Schema.NET"
+api = ""
+mcp_server = ""
+maintainer = false

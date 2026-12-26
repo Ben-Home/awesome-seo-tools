@@ -1,0 +1,11 @@
+name = "Schema & Structured Data for WP & AMP"
+url = "https://structured-data-for-wp.com/"
+category = "schema"
+blurb = "WordPress plugin with many schema types and rules for where each one is added."
+pricing = "freemium"
+free_tier = true
+open_source = false
+repo = ""
+api = ""
+mcp_server = ""
+maintainer = false

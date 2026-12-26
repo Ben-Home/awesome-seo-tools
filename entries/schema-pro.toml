@@ -1,0 +1,11 @@
+name = "Schema Pro"
+url = "https://wpschema.com/"
+category = "schema"
+blurb = "WordPress plugin that adds schema types to pages by display rules."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = ""
+mcp_server = ""
+maintainer = false

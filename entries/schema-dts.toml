@@ -1,0 +1,11 @@
+name = "schema-dts"
+url = "https://github.com/google/schema-dts"
+category = "schema"
+blurb = "TypeScript types for writing JSON-LD with the schema.org vocabulary."
+pricing = "free"
+free_tier = true
+open_source = true
+repo = "https://github.com/google/schema-dts"
+api = ""
+mcp_server = ""
+maintainer = false

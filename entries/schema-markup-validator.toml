@@ -1,0 +1,11 @@
+name = "Schema Markup Validator"
+url = "https://validator.schema.org/"
+category = "schema"
+blurb = "Checks all schema.org markup of a page or code snippet, not only what Google uses."
+pricing = "free"
+free_tier = true
+open_source = false
+repo = ""
+api = ""
+mcp_server = ""
+maintainer = false
