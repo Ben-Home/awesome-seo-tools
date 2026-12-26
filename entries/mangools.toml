@@ -1,0 +1,11 @@
+name = "Mangools"
+url = "https://mangools.com/"
+category = "keyword-research"
+blurb = "Keyword finder with linked tools for result pages, rank tracking, backlinks and site profiles."
+pricing = "freemium"
+free_tier = true
+open_source = false
+repo = ""
+api = "https://mangools.com/api"
+mcp_server = "https://mangools.com/mcp"
+maintainer = false

@@ -1,0 +1,11 @@
+name = "mcp-server-gsc"
+url = "https://github.com/ahonn/mcp-server-gsc"
+category = "apis-mcp"
+blurb = "Search Console queries, period comparison and URL inspection for AI assistants, read-only by default."
+pricing = "free"
+free_tier = true
+open_source = true
+repo = "https://github.com/ahonn/mcp-server-gsc"
+api = ""
+mcp_server = "https://github.com/ahonn/mcp-server-gsc"
+maintainer = false

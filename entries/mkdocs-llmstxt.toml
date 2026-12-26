@@ -1,0 +1,11 @@
+name = "mkdocs-llmstxt"
+url = "https://github.com/pawamoy/mkdocs-llmstxt"
+category = "llms-txt"
+blurb = "Writes /llms.txt from the MkDocs pages you select."
+pricing = "free"
+free_tier = true
+open_source = true
+repo = "https://github.com/pawamoy/mkdocs-llmstxt"
+api = ""
+mcp_server = ""
+maintainer = false

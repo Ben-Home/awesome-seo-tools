@@ -1,0 +1,11 @@
+name = "PageSpeed Insights"
+url = "https://pagespeed.web.dev/"
+category = "technical-audit"
+blurb = "Google's test of page speed, with lab results and field data from Chrome users."
+pricing = "free"
+free_tier = true
+open_source = false
+repo = ""
+api = "https://developers.google.com/speed/docs/insights/v5/get-started"
+mcp_server = ""
+maintainer = false

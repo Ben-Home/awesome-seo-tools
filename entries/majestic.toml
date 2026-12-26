@@ -1,0 +1,11 @@
+name = "Majestic"
+url = "https://majestic.com/"
+category = "backlinks"
+blurb = "Link index with its own Trust Flow and Citation Flow scores."
+pricing = "freemium"
+free_tier = true
+open_source = false
+repo = ""
+api = "https://developer-support.majestic.com/api/"
+mcp_server = ""
+maintainer = false

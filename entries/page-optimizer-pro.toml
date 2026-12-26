@@ -1,0 +1,11 @@
+name = "Page Optimizer Pro"
+url = "https://www.pageoptimizer.pro/"
+category = "content"
+blurb = "Compares your page with competing pages and lists on-page changes."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = "https://api-docs.pageoptimizer.pro/"
+mcp_server = ""
+maintainer = false

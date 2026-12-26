@@ -1,0 +1,11 @@
+name = "Moz Pro"
+url = "https://moz.com/products/pro"
+category = "backlinks"
+blurb = "Link and keyword research, rank tracking and site crawls, with the Domain Authority score."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = "https://moz.com/api/docs"
+mcp_server = ""
+maintainer = false

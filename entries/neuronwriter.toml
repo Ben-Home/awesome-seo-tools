@@ -1,0 +1,11 @@
+name = "NeuronWriter"
+url = "https://neuronwriter.com/"
+category = "content"
+blurb = "Content editor with briefs, term suggestions and a comparison with competing pages."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = ""
+mcp_server = "https://neuronwriter.com/features/neuronwriter-mcp-agent-to-agent-protocols/"
+maintainer = false

@@ -1,0 +1,11 @@
+name = "Otterly.AI"
+url = "https://otterly.ai/"
+category = "ai-visibility"
+blurb = "Runs your prompts in AI search engines and reports brand mentions and citations."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = "https://docs.otterly.ai/introduction"
+mcp_server = "https://otterly.ai/features/mcp"
+maintainer = false

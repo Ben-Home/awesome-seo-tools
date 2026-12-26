@@ -1,0 +1,11 @@
+name = "OpenSERP"
+url = "https://openserp.org/"
+category = "apis-mcp"
+blurb = "Self-hosted search API for Google, Bing, Yandex, Baidu, DuckDuckGo and Ecosia."
+pricing = "freemium"
+free_tier = true
+open_source = true
+repo = "https://github.com/karust/openserp"
+api = "https://openserp.org/docs/"
+mcp_server = ""
+maintainer = false

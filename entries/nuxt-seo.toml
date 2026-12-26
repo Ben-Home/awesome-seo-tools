@@ -1,0 +1,11 @@
+name = "Nuxt SEO"
+url = "https://nuxtseo.com/"
+category = "content"
+blurb = "Nuxt modules for robots.txt, sitemaps, social images, schema and link checks."
+pricing = "freemium"
+free_tier = true
+open_source = true
+repo = "https://github.com/harlan-zw/nuxt-seo"
+api = ""
+mcp_server = "https://nuxtseo.com/docs/nuxt-seo/guides/mcp"
+maintainer = false
