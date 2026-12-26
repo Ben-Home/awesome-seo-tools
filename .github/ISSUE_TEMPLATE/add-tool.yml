@@ -1,0 +1,75 @@
+name: Add a tool
+description: Suggest an SEO or AI-search tool (if you cannot open a PR)
+title: "Add: "
+labels: [add-tool]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Address of the product page (https, no affiliate or tracking parts)
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - keyword-research
+        - rank-tracking
+        - technical-audit
+        - backlinks
+        - content
+        - local
+        - ai-visibility
+        - llms-txt
+        - schema
+        - apis-mcp
+    validations:
+      required: true
+  - type: input
+    id: blurb
+    attributes:
+      label: What it does (one sentence, your own words, at most 140 characters)
+    validations:
+      required: true
+  - type: dropdown
+    id: pricing
+    attributes:
+      label: Pricing
+      description: A tool that only has a timed trial or a one-time credit is paid.
+      options:
+        - free (no paid plan)
+        - freemium (free version or renewing free quota, plus paid plans)
+        - paid
+    validations:
+      required: true
+  - type: input
+    id: pricing-page
+    attributes:
+      label: Address of the pricing page
+  - type: input
+    id: repo
+    attributes:
+      label: GitHub repository (if it is open source)
+  - type: input
+    id: api
+    attributes:
+      label: API documentation
+  - type: input
+    id: mcp-server
+    attributes:
+      label: MCP server (repository or documentation)
+  - type: checkboxes
+    id: flags
+    attributes:
+      label: Checks
+      options:
+        - label: It is a tool, not an agency, a service, a course or a blog.
+          required: true
+        - label: I work for the vendor or made this tool.
