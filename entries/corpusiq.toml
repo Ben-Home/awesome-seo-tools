@@ -1,0 +1,11 @@
+name = "CorpusIQ"
+url = "https://www.corpusiq.io/"
+category = "ai-visibility"
+blurb = "Audits why a brand is missing from ChatGPT, Claude and Perplexity answers."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = "https://www.corpusiq.io/docs/api"
+mcp_server = "https://www.corpusiq.io/mcp"
+maintainer = false
