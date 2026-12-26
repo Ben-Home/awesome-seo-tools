@@ -1,0 +1,11 @@
+name = "Spatie Schema.org"
+url = "https://github.com/spatie/schema-org"
+category = "schema"
+blurb = "PHP builder for all schema.org types that prints JSON-LD."
+pricing = "free"
+free_tier = true
+open_source = true
+repo = "https://github.com/spatie/schema-org"
+api = ""
+mcp_server = ""
+maintainer = false

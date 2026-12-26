@@ -1,0 +1,11 @@
+name = "squirrelscan"
+url = "https://squirrelscan.com/"
+category = "technical-audit"
+blurb = "Checks a site for SEO, speed, security and accessibility, with fixes for coding agents."
+pricing = "freemium"
+free_tier = true
+open_source = false
+repo = ""
+api = ""
+mcp_server = "https://docs.squirrelscan.com/developers/mcp"
+maintainer = false

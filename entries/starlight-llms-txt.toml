@@ -1,0 +1,11 @@
+name = "starlight-llms-txt"
+url = "https://github.com/delucis/starlight-llms-txt"
+category = "llms-txt"
+blurb = "Adds llms.txt files to a Starlight docs site."
+pricing = "free"
+free_tier = true
+open_source = true
+repo = "https://github.com/delucis/starlight-llms-txt"
+api = ""
+mcp_server = ""
+maintainer = false

@@ -1,0 +1,11 @@
+name = "Slim SEO"
+url = "https://wpslimseo.com/"
+category = "content"
+blurb = "WordPress plugin that sets meta tags, schema and sitemaps without configuration."
+pricing = "freemium"
+free_tier = true
+open_source = false
+repo = ""
+api = ""
+mcp_server = ""
+maintainer = false
