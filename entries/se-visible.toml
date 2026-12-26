@@ -1,0 +1,11 @@
+name = "SE Visible"
+url = "https://visible.seranking.com/"
+category = "ai-visibility"
+blurb = "Brand tracking in AI answers by the makers of SE Ranking, with sources and competitors."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = "https://seranking.com/api/se-visible/"
+mcp_server = ""
+maintainer = false

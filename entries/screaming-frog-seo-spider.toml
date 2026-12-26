@@ -1,0 +1,11 @@
+name = "Screaming Frog SEO Spider"
+url = "https://www.screamingfrog.co.uk/seo-spider/"
+category = "technical-audit"
+blurb = "Desktop crawler that lists technical problems; the free version stops at 500 URLs per crawl."
+pricing = "freemium"
+free_tier = true
+open_source = false
+repo = ""
+api = ""
+mcp_server = ""
+maintainer = false

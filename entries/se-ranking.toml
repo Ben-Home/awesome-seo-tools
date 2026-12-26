@@ -1,0 +1,11 @@
+name = "SE Ranking"
+url = "https://seranking.com/"
+category = "rank-tracking"
+blurb = "Tracks rankings, with keyword research, site audits and client reports."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = "https://seranking.com/api.html"
+mcp_server = "https://seranking.com/mcp.html"
+maintainer = false
