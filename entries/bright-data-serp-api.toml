@@ -1,0 +1,11 @@
+name = "Bright Data SERP API"
+url = "https://brightdata.com/products/serp-api"
+category = "apis-mcp"
+blurb = "Search results from several engines as JSON or HTML, priced per request."
+pricing = "freemium"
+free_tier = true
+open_source = false
+repo = ""
+api = "https://docs.brightdata.com/products/serp-api/introduction"
+mcp_server = "https://docs.brightdata.com/products/mcp-server/overview"
+maintainer = false

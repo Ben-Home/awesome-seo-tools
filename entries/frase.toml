@@ -1,0 +1,11 @@
+name = "Frase"
+url = "https://www.frase.io/"
+category = "content"
+blurb = "Researches a topic, builds a content brief and scores the draft."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = "https://www.frase.io/features/api-integrations"
+mcp_server = "https://www.frase.io/features/mcp"
+maintainer = false

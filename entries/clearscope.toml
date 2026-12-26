@@ -1,0 +1,11 @@
+name = "Clearscope"
+url = "https://www.clearscope.io/"
+category = "content"
+blurb = "Finds topics, grades drafts and monitors published pages in search and AI answers."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = ""
+mcp_server = ""
+maintainer = false

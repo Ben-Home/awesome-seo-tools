@@ -1,0 +1,11 @@
+name = "cognitiveSEO"
+url = "https://cognitiveseo.com/"
+category = "backlinks"
+blurb = "Backlink analysis with content audits and rank tracking."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = "https://cognitiveseo.com/api/"
+mcp_server = ""
+maintainer = false

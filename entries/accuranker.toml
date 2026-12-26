@@ -1,0 +1,11 @@
+name = "AccuRanker"
+url = "https://www.accuranker.com/"
+category = "rank-tracking"
+blurb = "Rank tracker for agencies and large sites, with real-time updates and forecasts."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = "https://www.accuranker.com/features/api-integrations/"
+mcp_server = "https://www.accuranker.com/features/accuranker-mcp/"
+maintainer = false

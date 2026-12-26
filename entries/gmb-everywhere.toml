@@ -1,0 +1,11 @@
+name = "GMB Everywhere"
+url = "https://www.gmbeverywhere.com/"
+category = "local"
+blurb = "Browser extension that audits Google Business Profiles and compares competitors."
+pricing = "freemium"
+free_tier = true
+open_source = false
+repo = ""
+api = ""
+mcp_server = ""
+maintainer = false

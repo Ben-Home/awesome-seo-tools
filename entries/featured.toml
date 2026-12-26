@@ -1,0 +1,11 @@
+name = "Featured"
+url = "https://featured.com/"
+category = "backlinks"
+blurb = "Collects journalist requests, podcasts and awards that you can pitch for coverage."
+pricing = "freemium"
+free_tier = true
+open_source = false
+repo = ""
+api = ""
+mcp_server = "https://featured.com/mcp"
+maintainer = false

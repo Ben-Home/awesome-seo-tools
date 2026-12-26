@@ -1,0 +1,11 @@
+name = "DebugBear"
+url = "https://www.debugbear.com/"
+category = "technical-audit"
+blurb = "Monitors page speed and Core Web Vitals with lab tests and real user data."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = "https://www.debugbear.com/docs/api"
+mcp_server = "https://www.debugbear.com/docs/mcp"
+maintainer = false

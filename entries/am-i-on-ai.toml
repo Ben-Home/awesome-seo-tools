@@ -1,0 +1,11 @@
+name = "Am I On AI"
+url = "https://www.amionai.com/"
+category = "ai-visibility"
+blurb = "Checks if ChatGPT and other assistants recommend a business, with a competitor comparison."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = ""
+mcp_server = ""
+maintainer = false

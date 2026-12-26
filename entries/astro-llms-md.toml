@@ -1,0 +1,11 @@
+name = "astro-llms-md"
+url = "https://github.com/tfmurad/astro-llms-md"
+category = "llms-txt"
+blurb = "Writes llms.txt, llms-full.txt and Markdown pages when an Astro site is built."
+pricing = "free"
+free_tier = true
+open_source = true
+repo = "https://github.com/tfmurad/astro-llms-md"
+api = ""
+mcp_server = ""
+maintainer = false

@@ -1,0 +1,11 @@
+name = "DataForSEO"
+url = "https://dataforseo.com/"
+category = "apis-mcp"
+blurb = "Pay-as-you-go API for search results, keywords, backlinks and on-page data."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = "https://docs.dataforseo.com/v3/"
+mcp_server = "https://dataforseo.com/model-context-protocol"
+maintainer = false

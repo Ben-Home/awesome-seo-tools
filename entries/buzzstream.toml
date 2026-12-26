@@ -1,0 +1,11 @@
+name = "BuzzStream"
+url = "https://www.buzzstream.com/"
+category = "backlinks"
+blurb = "Finds contacts and manages e-mail outreach for links and press coverage."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = "https://api.buzzstream.com"
+mcp_server = ""
+maintainer = false

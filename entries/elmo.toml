@@ -1,0 +1,11 @@
+name = "Elmo"
+url = "https://www.elmohq.com/"
+category = "ai-visibility"
+blurb = "Self-hosted or cloud tracking of brand mentions in ChatGPT, Perplexity and Gemini."
+pricing = "freemium"
+free_tier = true
+open_source = true
+repo = "https://github.com/elmohq/elmo"
+api = "https://www.elmohq.com/docs/api"
+mcp_server = "https://www.elmohq.com/features/api-and-mcp"
+maintainer = false

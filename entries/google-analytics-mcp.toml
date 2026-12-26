@@ -1,0 +1,11 @@
+name = "Google Analytics MCP"
+url = "https://github.com/googleanalytics/google-analytics-mcp"
+category = "apis-mcp"
+blurb = "Google's own server for running Analytics reports from an AI assistant."
+pricing = "free"
+free_tier = true
+open_source = true
+repo = "https://github.com/googleanalytics/google-analytics-mcp"
+api = ""
+mcp_server = "https://github.com/googleanalytics/google-analytics-mcp"
+maintainer = false

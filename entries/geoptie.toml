@@ -1,0 +1,11 @@
+name = "Geoptie"
+url = "https://geoptie.com/"
+category = "ai-visibility"
+blurb = "Tracks how AI assistants answer buyer questions and which sources they cite."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = "https://geoptie.com/docs"
+mcp_server = "https://geoptie.com/ai-visibility-mcp"
+maintainer = false

@@ -1,0 +1,11 @@
+name = "BacklinkScan"
+url = "https://backlinkscan.com/"
+category = "backlinks"
+blurb = "Daily backlink monitoring with alerts for new and lost links, and disavow files."
+pricing = "freemium"
+free_tier = true
+open_source = false
+repo = ""
+api = ""
+mcp_server = ""
+maintainer = false

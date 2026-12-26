@@ -1,0 +1,11 @@
+name = "BrightLocal"
+url = "https://www.brightlocal.com/"
+category = "local"
+blurb = "Local rank tracking, listing audits, citations and review management."
+pricing = "paid"
+free_tier = false
+open_source = false
+repo = ""
+api = "https://www.brightlocal.com/platform/api-solutions/"
+mcp_server = ""
+maintainer = false

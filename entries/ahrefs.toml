@@ -1,0 +1,11 @@
+name = "Ahrefs"
+url = "https://ahrefs.com/"
+category = "backlinks"
+blurb = "Backlink index with keyword research, site audits and rank tracking."
+pricing = "freemium"
+free_tier = true
+open_source = false
+repo = ""
+api = "https://docs.ahrefs.com/en/api/docs/introduction"
+mcp_server = "https://ahrefs.com/seo-mcp"
+maintainer = false
