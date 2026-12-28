@@ -1,7 +1,7 @@
 name = "CorpusIQ"
-url = "https://www.corpusiq.io/"
+url = "https://www.corpusiq.io/skill/ai-seo"
 category = "ai-visibility"
-blurb = "Audits why a brand is missing from ChatGPT, Claude and Perplexity answers."
+blurb = "Runs brand prompt tests in ChatGPT, Claude and Perplexity and maps the content, schema and citation gaps behind misses."
 pricing = "paid"
 free_tier = false
 open_source = false
