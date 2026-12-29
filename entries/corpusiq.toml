@@ -1,7 +1,7 @@
 name = "CorpusIQ"
 url = "https://www.corpusiq.io/skill/ai-seo"
 category = "ai-visibility"
-blurb = "Runs brand prompt tests in ChatGPT, Claude and Perplexity and maps the content, schema and citation gaps behind misses."
+blurb = "Shows which AI assistant prompts surface a brand, from tests you supply, and the content, schema and citation gaps behind misses."
 pricing = "paid"
 free_tier = false
 open_source = false
